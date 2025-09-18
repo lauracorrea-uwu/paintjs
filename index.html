@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.10/lib/p5.min.js
+"></script>
+</head>
+<body>
+    Hola :D
+    <script>
+        let nombreMaria = "Maria";
+        let nombreJuan = "Juan";
+        let edadmaria = 32;
+        let edadjuan = 25;
+        let edadTotal = 0;
+        let esMayordeEdad;
+        let nombreAdriana = 
+        null;
+
+        
+        console.log(edadTotal);
+        console.log(nombreJuan + " tiene " + edadjuan + " años ")
+        
+        if (edadjuan >= 18) {
+            esMayordeEdad = true;
+        }
+        else {
+            esMayordeEdad = false;
+        }
+        calcularEdad = () => {
+            //edad += 1;
+            edadTotal = edadjuan + edadmaria;
+        }
+        calcularEdad();
+        console.log(edadTotal);
+        console.log(esMayordeEdad)
+    </script>
+</body>
+</html>
